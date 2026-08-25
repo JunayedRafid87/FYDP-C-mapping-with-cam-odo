@@ -1,0 +1,6 @@
+[console_scripts]
+odom_gate_node = fypd_cv2.odom_gate_node:main
+scan_mux_node = fypd_cv2.scan_mux_node:main
+scan_to_pointcloud = fypd_cv2.scan_to_pointcloud:main
+tilt_tf_broadcaster = fypd_cv2.tilt_tf_broadcaster:main
+
